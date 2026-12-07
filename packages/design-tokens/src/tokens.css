@@ -1,0 +1,31 @@
+/* Single source of truth for colour tokens. Approved in MASTER DESIGN SYSTEM §3.
+   Do not edit without an entry in DESIGN_CHANGE_REQUESTS.md. */
+:root {
+  --bg: #F7F7F4; --surface: #FFFFFF; --surface-2: #F0F0EC;
+  --text: #20221F; --text-2: #777A73; --muted: #8E9088; --border: #E8E9E3;
+  --accent: #52634A; --accent-soft: #E9EEE5; --accent-ink: #FFFFFF;
+  --ok: #27845C; --warn: #9A6A1F; --bad: #C6534D; --info: #4779B8;
+  --ok-bg: #E4F2EB; --warn-bg: #F8EFDD; --bad-bg: #F8E6E5; --info-bg: #E5EDF7;
+  --shadow-pop: 0 8px 24px rgba(32, 34, 31, 0.12);
+  color-scheme: light;
+}
+:root[data-theme="dark"] {
+  --bg: #151714; --surface: #1E211C; --surface-2: #272B25;
+  --text: #F2F2EC; --text-2: #A6AAA0; --muted: #8C9087; --border: #32362F;
+  --accent: #8FA884; --accent-soft: #2A3326; --accent-ink: #151714;
+  --ok: #5DB98A; --warn: #E2AE58; --bad: #DF716A; --info: #7FA8DC;
+  --ok-bg: #1F3228; --warn-bg: #3A301C; --bad-bg: #3B2422; --info-bg: #22303F;
+  --shadow-pop: 0 8px 24px rgba(0, 0, 0, 0.4);
+  color-scheme: dark;
+}
+
+/* Kitchen display theme: Master Design System §12. Dark theme is specific to kitchen operations. */
+:root[data-theme="kitchen"] {
+  --bg: #171917; --surface: #222521; --surface-2: #2B2F29;
+  --text: #F5F5EF; --text-2: #A6AAA0; --muted: #8C9087; --border: #3A3F37;
+  --accent: #8FA884; --accent-soft: #2A3326; --accent-ink: #151714;
+  --ok: #5DB98A; --warn: #E2AE58; --bad: #DF716A; --info: #7FA8DC;
+  --ok-bg: #1F3228; --warn-bg: #3A301C; --bad-bg: #3B2422; --info-bg: #22303F;
+  --shadow-pop: 0 8px 24px rgba(0, 0, 0, 0.5);
+  color-scheme: dark;
+}

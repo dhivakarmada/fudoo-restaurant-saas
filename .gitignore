@@ -1,0 +1,8 @@
+node_modules
+.next
+.turbo
+data/
+.env
+.env.local
+*.enc
+.keyfile

@@ -1,0 +1,13 @@
+{
+  "name": "dev-server",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "node server.mjs",
+    "build": "echo \"dev-server: nothing to build\"",
+    "typecheck": "echo ok",
+    "lint": "echo ok",
+    "test": "node lib.test.mjs && node smoke.mjs"
+  }
+}

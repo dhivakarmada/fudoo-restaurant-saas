@@ -1,0 +1,3 @@
+{ "name": "@repo/live", "version": "0.1.0", "private": true, "main": "./src/index.ts",
+  "dependencies": { "@repo/types": "workspace:*", "@repo/ui": "workspace:*", "lucide-react": "^0.462.0" },
+  "peerDependencies": { "react": "^18.3.0" }, "devDependencies": { "@types/react": "^18.3.0" } }
